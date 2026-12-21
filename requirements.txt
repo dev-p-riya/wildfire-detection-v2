@@ -1,0 +1,12 @@
+# Runtime dependencies. Ranges (not exact future pins) so the project
+# installs on a current Python 3.11+ environment.
+Django>=5.0,<6.0
+python-dotenv>=1.0
+requests>=2.31
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+# rasterio is only needed for land-cover raster processing
+# (detection/landcover.py, add_landcover command). If it fails to
+# install on your platform, the rest of the app still runs.
+rasterio>=1.3

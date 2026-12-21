@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Django / database
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# ML artifacts / data
+*.joblib
+*.pkl
+*.pickle
+models/
+data/raw/
+*.tif
+*.tiff
+
+# Testing / caches
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
